@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:gabbro_block_from_smelting_gabbro_cobble_block"
+        "recipes": "undergroundbiomesconstructsreworked:gabbro_block_from_smelting_gabbro_cobble_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

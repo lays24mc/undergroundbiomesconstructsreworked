@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:emerald_from_blasting_quartzite_emerald_ore"
+        "recipes": "undergroundbiomesconstructsreworked:emerald_from_blasting_quartzite_emerald_ore"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

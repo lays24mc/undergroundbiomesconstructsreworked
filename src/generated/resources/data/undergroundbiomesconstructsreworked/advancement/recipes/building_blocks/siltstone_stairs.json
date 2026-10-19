@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:siltstone_stairs"
+        "recipes": "undergroundbiomesconstructsreworked:siltstone_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

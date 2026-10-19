@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:komatiite_stone_button"
+        "recipes": "undergroundbiomesconstructsreworked:komatiite_stone_button"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

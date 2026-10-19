@@ -1428,5 +1428,47 @@ public class UBCBlockTagProvider extends BlockTagsProvider {
                 .add(BlackGraniteBlocks.BLACK_GRANITE_STONE_BUTTON.getKey())
                 .add(GabbroBlocks.GABBRO_STONE_BUTTON.getKey())
                 .add(GneissBlocks.GNEISS_STONE_BUTTON.getKey());
+
+        // ------------------------------------------------------------
+        // Common (NeoForge "c:") tags
+        // ------------------------------------------------------------
+        tag(Tags.Blocks.STONES)
+                .add(SoapstoneBlocks.SOAPSTONE_BLOCK.getKey())
+                .add(RhyoliteBlocks.RHYOLITE_BLOCK.getKey())
+                .add(RedGraniteBlocks.RED_GRANITE_BLOCK.getKey())
+                .add(QuartziteBlocks.QUARTZITE_BLOCK.getKey())
+                .add(MigmatiteBlocks.MIGMATITE_BLOCK.getKey())
+                .add(MarbleBlocks.MARBLE_BLOCK.getKey())
+                .add(LimestoneBlocks.LIMESTONE_BLOCK.getKey())
+                .add(SiltstoneBlocks.SILTSTONE_BLOCK.getKey())
+                .add(BlueschistBlocks.BLUESCHIST_BLOCK.getKey())
+                .add(GreenschistBlocks.GREENSCHIST_BLOCK.getKey())
+                .add(ChalkBlocks.CHALK_BLOCK.getKey())
+                .add(ShaleBlocks.SHALE_BLOCK.getKey())
+                .add(ChertBlocks.CHERT_BLOCK.getKey())
+                .add(LigniteBlocks.LIGNITE_BLOCK.getKey())
+                .add(DolomiteBlocks.DOLOMITE_BLOCK.getKey())
+                .add(EclogiteBlocks.ECLOGITE_BLOCK.getKey())
+                .add(GreywackeBlocks.GREYWACKE_BLOCK.getKey())
+                .add(KomatiiteBlocks.KOMATIITE_BLOCK.getKey())
+                .add(DaciteBlocks.DACITE_BLOCK.getKey())
+                .add(BlackGraniteBlocks.BLACK_GRANITE_BLOCK.getKey())
+                .add(GabbroBlocks.GABBRO_BLOCK.getKey())
+                .add(GneissBlocks.GNEISS_BLOCK.getKey());
+
+        tag(Tags.Blocks.COBBLESTONES_NORMAL)
+                .add(BlackGraniteBlocks.BLACK_GRANITE_COBBLE_BLOCK.getKey())
+                .add(BlueschistBlocks.BLUESCHIST_COBBLE_BLOCK.getKey())
+                .add(DaciteBlocks.DACITE_COBBLE_BLOCK.getKey())
+                .add(GabbroBlocks.GABBRO_COBBLE_BLOCK.getKey())
+                .add(GneissBlocks.GNEISS_COBBLE_BLOCK.getKey())
+                .add(GreenschistBlocks.GREENSCHIST_COBBLE_BLOCK.getKey())
+                .add(KomatiiteBlocks.KOMATIITE_COBBLE_BLOCK.getKey())
+                .add(MarbleBlocks.MARBLE_COBBLE_BLOCK.getKey())
+                .add(MigmatiteBlocks.MIGMATITE_COBBLE_BLOCK.getKey())
+                .add(QuartziteBlocks.QUARTZITE_COBBLE_BLOCK.getKey())
+                .add(RedGraniteBlocks.RED_GRANITE_COBBLE_BLOCK.getKey())
+                .add(RhyoliteBlocks.RHYOLITE_COBBLE_BLOCK.getKey())
+                .add(SoapstoneBlocks.SOAPSTONE_COBBLE_BLOCK.getKey());
     }
 }

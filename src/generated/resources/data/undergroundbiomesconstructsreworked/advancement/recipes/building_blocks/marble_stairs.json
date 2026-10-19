@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:marble_stairs"
+        "recipes": "undergroundbiomesconstructsreworked:marble_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

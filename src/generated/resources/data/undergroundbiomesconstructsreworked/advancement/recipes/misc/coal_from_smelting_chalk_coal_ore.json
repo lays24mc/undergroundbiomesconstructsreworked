@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:coal_from_smelting_chalk_coal_ore"
+        "recipes": "undergroundbiomesconstructsreworked:coal_from_smelting_chalk_coal_ore"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

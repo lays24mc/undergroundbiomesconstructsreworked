@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:greenschist_stairs"
+        "recipes": "undergroundbiomesconstructsreworked:greenschist_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

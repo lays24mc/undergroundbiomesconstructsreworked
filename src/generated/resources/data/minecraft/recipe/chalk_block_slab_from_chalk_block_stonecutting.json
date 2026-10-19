@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "undergroundbiomesconstructsreworked:chalk_block",
-  "result": {
-    "count": 2,
-    "id": "undergroundbiomesconstructsreworked:chalk_block_slab"
-  }
-}

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:chert_stairs"
+        "recipes": "undergroundbiomesconstructsreworked:chert_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

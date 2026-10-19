@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:diamond_from_smelting_migmatite_diamond_ore"
+        "recipes": "undergroundbiomesconstructsreworked:diamond_from_smelting_migmatite_diamond_ore"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

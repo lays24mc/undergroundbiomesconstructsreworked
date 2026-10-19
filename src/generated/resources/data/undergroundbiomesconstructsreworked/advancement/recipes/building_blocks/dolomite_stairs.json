@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:dolomite_stairs"
+        "recipes": "undergroundbiomesconstructsreworked:dolomite_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

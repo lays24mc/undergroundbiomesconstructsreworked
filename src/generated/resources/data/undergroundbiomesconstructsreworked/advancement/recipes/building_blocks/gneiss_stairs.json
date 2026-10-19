@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:gneiss_stairs"
+        "recipes": "undergroundbiomesconstructsreworked:gneiss_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:shale_stairs"
+        "recipes": "undergroundbiomesconstructsreworked:shale_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:blueschist_stone_button"
+        "recipes": "undergroundbiomesconstructsreworked:blueschist_stone_button"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

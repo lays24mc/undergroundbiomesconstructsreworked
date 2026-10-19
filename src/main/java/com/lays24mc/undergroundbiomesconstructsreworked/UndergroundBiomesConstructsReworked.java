@@ -4,6 +4,7 @@ import com.lays24mc.undergroundbiomesconstructsreworked.block.*;
 import com.lays24mc.undergroundbiomesconstructsreworked.block.custom.UBCBlocks;
 import com.lays24mc.undergroundbiomesconstructsreworked.block.custom.UBCSlabBlocks;
 import com.lays24mc.undergroundbiomesconstructsreworked.item.UBCItems;
+import com.lays24mc.undergroundbiomesconstructsreworked.worldgen.UBCFeatures;
 import com.mojang.logging.LogUtils;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -48,6 +49,7 @@ public class UndergroundBiomesConstructsReworked {
         modEventBus.addListener(this::commonSetup);
 
         UBCItems.register(modEventBus);
+        UBCFeatures.FEATURES.register(modEventBus);
 
         SoapstoneBlocks.register(modEventBus);
         RhyoliteBlocks.register(modEventBus);
@@ -76,7 +78,7 @@ public class UndergroundBiomesConstructsReworked {
 
         NeoForge.EVENT_BUS.register(this);
 
-        modContainer.registerConfig(ModConfig.Type.SERVER, Config.SPEC);
+        modContainer.registerConfig(ModConfig.Type.SYNCED, Config.SPEC);
     }
 
     public static final DeferredHolder<CreativeModeTab, CreativeModeTab> CREACTIVE_TAB = CREATIVE_MODE_TABS.register(

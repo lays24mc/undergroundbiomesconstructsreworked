@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:marble_block_from_smelting_marble_cobble_block"
+        "recipes": "undergroundbiomesconstructsreworked:marble_block_from_smelting_marble_cobble_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

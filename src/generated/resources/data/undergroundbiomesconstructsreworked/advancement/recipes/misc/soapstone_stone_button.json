@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:soapstone_stone_button"
+        "recipes": "undergroundbiomesconstructsreworked:soapstone_stone_button"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

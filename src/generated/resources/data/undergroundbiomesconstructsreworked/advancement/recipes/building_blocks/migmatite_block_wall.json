@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:migmatite_block_wall"
+        "recipes": "undergroundbiomesconstructsreworked:migmatite_block_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

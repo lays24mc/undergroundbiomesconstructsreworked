@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:soapstone_block_from_smelting_soapstone_cobble_block"
+        "recipes": "undergroundbiomesconstructsreworked:soapstone_block_from_smelting_soapstone_cobble_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

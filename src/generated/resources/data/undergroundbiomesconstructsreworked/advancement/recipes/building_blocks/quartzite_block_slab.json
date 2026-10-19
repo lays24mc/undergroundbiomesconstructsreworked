@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:quartzite_block_slab"
+        "recipes": "undergroundbiomesconstructsreworked:quartzite_block_slab"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -1,8 +1,0 @@
-{
-  "type": "minecraft:stonecutting",
-  "ingredient": "undergroundbiomesconstructsreworked:gabbro_block",
-  "result": {
-    "count": 2,
-    "id": "undergroundbiomesconstructsreworked:gabbro_block_slab"
-  }
-}

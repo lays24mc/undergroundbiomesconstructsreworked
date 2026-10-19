@@ -1,4 +1,5 @@
-// 26.2	2026-06-17T09:51:57.8695314	Tags for minecraft:block mod id undergroundbiomesconstructsreworked
+// 26.3	2026-09-30T18:01:16.6239499	Tags for minecraft:block mod id undergroundbiomesconstructsreworked
+3c4a2c4f6eca4fbe8a5e660bd83dbb94548a07a0 data/c/tags/block/cobblestones/normal.json
 8b1b52de85727aad516c23c494d7f55b79a6b3e3 data/c/tags/block/ores/coal.json
 f5ffae36ff5e9840eae2fc2f5115d7256d90302c data/c/tags/block/ores/copper.json
 2aea6f1cdb0c90f2d2f8f36347c047fdb781e3d3 data/c/tags/block/ores/diamond.json
@@ -7,6 +8,7 @@ b3d74e6502ab7080fba53d5e9542eeb6aea71397 data/c/tags/block/ores/emerald.json
 46af3ad1c8268b027410fefd2618ce7bcbdd78c9 data/c/tags/block/ores/iron.json
 5b9ec93e3d999e5f89fae5ef81bd5a8bdde3ab4f data/c/tags/block/ores/lapis.json
 6944fb2e2fd4b903f8b429f605613dceb06248e6 data/c/tags/block/ores/redstone.json
+ff8792c9ebdca3df518d86b1fc1bb449f3a0b438 data/c/tags/block/stones.json
 ff8792c9ebdca3df518d86b1fc1bb449f3a0b438 data/minecraft/tags/block/base_stone_overworld.json
 a3f3965f00df60e7720adef9fdec273c570b0be0 data/minecraft/tags/block/buttons.json
 35133e95f1c8fdd7a1c21afcc231fc0bffefb9a8 data/minecraft/tags/block/incorrect_for_diamond_tool.json

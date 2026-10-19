@@ -1,0 +1,19 @@
+{
+  "type": "undergroundbiomesconstructsreworked:regional_stone",
+  "frequency": 0.02,
+  "max_y": {
+    "absolute": 192
+  },
+  "min_y": {
+    "absolute": 0
+  },
+  "noise_seed": 1142599299,
+  "state": "undergroundbiomesconstructsreworked:rhyolite_block",
+  "target": {
+    "predicate_type": "minecraft:tag_match",
+    "tag": "minecraft:stone_ore_replaceables"
+  },
+  "threshold": 0.19,
+  "warp_frequency": 0.03,
+  "warp_strength": 15.0
+}

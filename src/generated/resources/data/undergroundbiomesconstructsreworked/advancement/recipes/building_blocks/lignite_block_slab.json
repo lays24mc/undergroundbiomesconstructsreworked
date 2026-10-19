@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:lignite_block_slab"
+        "recipes": "undergroundbiomesconstructsreworked:lignite_block_slab"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

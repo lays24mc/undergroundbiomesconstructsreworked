@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:black_granite_block_from_smelting_black_granite_cobble_block"
+        "recipes": "undergroundbiomesconstructsreworked:black_granite_block_from_smelting_black_granite_cobble_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

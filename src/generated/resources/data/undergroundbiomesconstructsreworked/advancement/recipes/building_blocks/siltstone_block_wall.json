@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:siltstone_block_wall"
+        "recipes": "undergroundbiomesconstructsreworked:siltstone_block_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

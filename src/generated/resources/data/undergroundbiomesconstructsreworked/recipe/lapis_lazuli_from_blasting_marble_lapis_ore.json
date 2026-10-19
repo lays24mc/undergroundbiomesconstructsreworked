@@ -1,6 +1,7 @@
 {
   "type": "minecraft:blasting",
   "category": "blocks",
+  "cookingtime": 100,
   "experience": 0.25,
   "group": "marble",
   "ingredient": "undergroundbiomesconstructsreworked:marble_lapis_ore",

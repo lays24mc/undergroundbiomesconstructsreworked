@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:greenschist_block_wall"
+        "recipes": "undergroundbiomesconstructsreworked:greenschist_block_wall"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

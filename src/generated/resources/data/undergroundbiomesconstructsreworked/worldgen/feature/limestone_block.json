@@ -1,0 +1,19 @@
+{
+  "type": "undergroundbiomesconstructsreworked:regional_stone",
+  "frequency": 0.02,
+  "max_y": {
+    "absolute": 128
+  },
+  "min_y": {
+    "absolute": -16
+  },
+  "noise_seed": -1576138041,
+  "state": "undergroundbiomesconstructsreworked:limestone_block",
+  "target": {
+    "predicate_type": "minecraft:tag_match",
+    "tag": "minecraft:stone_ore_replaceables"
+  },
+  "threshold": 0.26,
+  "warp_frequency": 0.03,
+  "warp_strength": 15.0
+}

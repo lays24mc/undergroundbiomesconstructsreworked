@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:ore",
+  "discard_chance_on_air_exposure": 0.5,
+  "size": 4,
+  "targets": [
+    {
+      "state": "undergroundbiomesconstructsreworked:red_granite_gold_ore",
+      "target": {
+        "block": "undergroundbiomesconstructsreworked:red_granite_block",
+        "predicate_type": "minecraft:block_match"
+      }
+    }
+  ]
+}

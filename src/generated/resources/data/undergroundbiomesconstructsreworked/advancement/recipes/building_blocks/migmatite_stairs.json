@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:migmatite_stairs"
+        "recipes": "undergroundbiomesconstructsreworked:migmatite_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

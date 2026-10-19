@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:raw_gold_from_smelting_chert_gold_ore"
+        "recipes": "undergroundbiomesconstructsreworked:raw_gold_from_smelting_chert_gold_ore"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:dacite_stairs"
+        "recipes": "undergroundbiomesconstructsreworked:dacite_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

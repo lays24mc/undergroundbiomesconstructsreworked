@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:quartzite_stairs"
+        "recipes": "undergroundbiomesconstructsreworked:quartzite_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

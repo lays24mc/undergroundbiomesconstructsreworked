@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:redstone_from_smelting_dacite_redstone_ore"
+        "recipes": "undergroundbiomesconstructsreworked:redstone_from_smelting_dacite_redstone_ore"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

@@ -10,7 +10,8 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.Identifier;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.minecraft.world.level.levelgen.VerticalAnchor;
-import net.minecraft.world.level.levelgen.feature.ConfiguredFeature;
+import net.minecraft.world.level.levelgen.feature.Feature;
+import net.minecraft.world.level.levelgen.placement.BiomeFilter;
 import net.minecraft.world.level.levelgen.placement.CountPlacement;
 import net.minecraft.world.level.levelgen.placement.HeightRangePlacement;
 import net.minecraft.world.level.levelgen.placement.PlacedFeature;
@@ -330,7 +331,7 @@ public class UBCPlacedFeatures {
 
     public static void bootstrap(BootstrapContext<PlacedFeature> context) {
 
-        var configuredFeatures = context.lookup(Registries.CONFIGURED_FEATURE);
+        var configuredFeatures = context.lookup(Registries.FEATURE);
         FileConfig config = FileConfig.of("config/undergroundbiomesconstructsreworked-server.toml");
         config.load();
 
@@ -341,15 +342,9 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, SOAPSTONE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_SOAPSTONE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateSoapstone", 2),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-32),
-                                VerticalAnchor.absolute(64)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
-        
+
         register(context, SOAPSTONE_COAL_ORE_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_SOAPSTONE_COAL_ORE_KEY),
                 commonOrePlacement(
@@ -476,13 +471,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, RHYOLITE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_RHYOLITE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateRyholite", 3),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(0),
-                                VerticalAnchor.absolute(192)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, RHYOLITE_COAL_ORE_PLACED_KEY,
@@ -612,13 +601,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, RED_GRANITE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_RED_GRANITE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateRedGranite", 3),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-64),
-                                VerticalAnchor.absolute(-16)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, RED_GRANITE_IRON_ORE_MIDDLE_PLACED_KEY,
@@ -769,13 +752,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, QUARTZITE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_QUARTZITE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateQuartzite", 2),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-64),
-                                VerticalAnchor.absolute(-32)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, QUARTZITE_IRON_ORE_MIDDLE_PLACED_KEY,
@@ -926,13 +903,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, MIGMATITE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_MIGMATITE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateMigmatite", 2),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-64),
-                                VerticalAnchor.absolute(-24)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, MIGMATITE_IRON_ORE_MIDDLE_PLACED_KEY,
@@ -1083,13 +1054,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, MARBLE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_MARBLE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateMarble", 3),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-48),
-                                VerticalAnchor.absolute(-8)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, MARBLE_IRON_ORE_MIDDLE_PLACED_KEY,
@@ -1240,13 +1205,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, LIMESTONE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_LIMESTONE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateLimestone", 3),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-16),
-                                VerticalAnchor.absolute(128)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, LIMESTONE_COAL_ORE_PLACED_KEY,
@@ -1376,13 +1335,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, SILTSTONE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_SILTSTONE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateSiltstone", 3),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(0),
-                                VerticalAnchor.absolute(96)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, SILTSTONE_COAL_ORE_PLACED_KEY,
@@ -1511,13 +1464,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, BLUESCHIST_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_BLUESCHIST_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateBlueschist", 2),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-48),
-                                VerticalAnchor.absolute(32)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, BLUESCHIST_COAL_ORE_PLACED_KEY,
@@ -1646,13 +1593,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, GREENSCHIST_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_GREENSCHIST_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateGreenschist", 2),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-32),
-                                VerticalAnchor.absolute(48)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, GREENSCHIST_COAL_ORE_PLACED_KEY,
@@ -1781,13 +1722,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, CHALK_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_CHALK_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateChalk", 3),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(32),
-                                VerticalAnchor.absolute(192)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, CHALK_COAL_ORE_PLACED_KEY,
@@ -1916,13 +1851,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, SHALE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_SHALE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateShale", 3),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-16),
-                                VerticalAnchor.absolute(64)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, SHALE_COAL_ORE_PLACED_KEY,
@@ -2051,12 +1980,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, CHERT_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_CHERT_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateChert", 2),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-32),
-                                VerticalAnchor.absolute(16)
-                        ))
+                List.of(BiomeFilter.biome())
         );
 
         register(context, CHERT_COAL_ORE_PLACED_KEY,
@@ -2164,12 +2088,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, LIGNITE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_LIGNITE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateLignite", 3),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(0),
-                                VerticalAnchor.absolute(128)
-                        ))
+                List.of(BiomeFilter.biome())
         );
 
         register(context, LIGNITE_COAL_ORE_PLACED_KEY,
@@ -2277,12 +2196,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, DOLOMITE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_DOLOMITE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateDolomite", 2),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-32),
-                                VerticalAnchor.absolute(64)
-                        ))
+                List.of(BiomeFilter.biome())
         );
 
         register(context, DOLOMITE_COAL_ORE_PLACED_KEY,
@@ -2390,12 +2304,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, ECLOGITE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_ECLOGITE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateEclogite", 2),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-48),
-                                VerticalAnchor.absolute(0)
-                        ))
+                List.of(BiomeFilter.biome())
         );
 
         register(context, ECLOGITE_COAL_ORE_PLACED_KEY,
@@ -2503,12 +2412,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, GREYWACKE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_GREYWACKE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateGreywacke", 2),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-16),
-                                VerticalAnchor.absolute(96)
-                        ))
+                List.of(BiomeFilter.biome())
         );
 
         register(context, GREYWACKE_COAL_ORE_PLACED_KEY,
@@ -2615,13 +2519,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, KOMATIITE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_KOMATIITE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateKomatiite", 2),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-32),
-                                VerticalAnchor.absolute(32)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, KOMATIITE_COAL_ORE_PLACED_KEY,
@@ -2750,13 +2648,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, DACITE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_DACITE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateDacite", 3),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(0),
-                                VerticalAnchor.absolute(128)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, DACITE_COAL_ORE_PLACED_KEY,
@@ -2885,13 +2777,7 @@ public class UBCPlacedFeatures {
          * ------------------------------------------------------------ */
         register(context, BLACK_GRANITE_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_BLACK_GRANITE_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateBlackGranite", 3),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-64),
-                                VerticalAnchor.absolute(-8)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, BLACK_GRANITE_IRON_ORE_MIDDLE_PLACED_KEY,
@@ -3044,13 +2930,7 @@ public class UBCPlacedFeatures {
 
         register(context, GABBRO_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_GABBRO_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateGabbro", 2),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-64),
-                                VerticalAnchor.absolute(-16)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, GABBRO_IRON_ORE_MIDDLE_PLACED_KEY,
@@ -3203,13 +3083,7 @@ public class UBCPlacedFeatures {
 
         register(context, GNEISS_BLOCK_PLACED_KEY,
                 configuredFeatures.getOrThrow(UBCConfiguredFeatures.OVERWORLD_GNEISS_BLOCK_KEY),
-                commonOrePlacement(
-                        config.getIntOrElse("shouldGenerateGneiss", 2),
-                        HeightRangePlacement.triangle(
-                                VerticalAnchor.absolute(-64),
-                                VerticalAnchor.absolute(-24)
-                        )
-                )
+                List.of(BiomeFilter.biome())
         );
 
         register(context, GNEISS_IRON_ORE_MIDDLE_PLACED_KEY,
@@ -3377,7 +3251,7 @@ public class UBCPlacedFeatures {
     private static void register(
             BootstrapContext<PlacedFeature> context,
             ResourceKey<PlacedFeature> key,
-            Holder<ConfiguredFeature<?, ?>> configuration,
+            Holder<Feature> configuration,
             List<PlacementModifier> modifiers
     ) {
         context.register(

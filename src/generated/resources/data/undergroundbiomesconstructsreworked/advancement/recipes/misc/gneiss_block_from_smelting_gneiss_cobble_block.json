@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:gneiss_block_from_smelting_gneiss_cobble_block"
+        "recipes": "undergroundbiomesconstructsreworked:gneiss_block_from_smelting_gneiss_cobble_block"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

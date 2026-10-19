@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:lignite_stairs"
+        "recipes": "undergroundbiomesconstructsreworked:lignite_stairs"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

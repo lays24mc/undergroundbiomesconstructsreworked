@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "undergroundbiomesconstructsreworked:raw_iron_from_smelting_black_granite_iron_ore"
+        "recipes": "undergroundbiomesconstructsreworked:raw_iron_from_smelting_black_granite_iron_ore"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
