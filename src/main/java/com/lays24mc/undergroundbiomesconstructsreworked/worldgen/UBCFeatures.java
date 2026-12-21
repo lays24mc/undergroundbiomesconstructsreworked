@@ -15,4 +15,7 @@ public class UBCFeatures {
 
     public static final DeferredHolder<MapCodec<? extends Feature>, MapCodec<RegionalStoneFeature>> REGIONAL_STONE =
             FEATURES.register("regional_stone", () -> RegionalStoneFeature.CODEC);
+
+    public static final DeferredHolder<MapCodec<? extends Feature>, MapCodec<StrataFeature>> STRATA =
+            FEATURES.register("strata", () -> StrataFeature.CODEC);
 }

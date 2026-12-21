@@ -8,20 +8,22 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import net.neoforged.neoforge.data.event.GatherDataEvent;
+import net.neoforged.neoforge.data.event.GatherDataRegistryEntriesEvent;
 
-import java.util.Set;
 import java.util.concurrent.CompletableFuture;
 
 //@EventBusSubscriber(modid = MoreWorldConstructs.MOD_ID, bus = EventBusSubscriber.Bus.MOD)
 @EventBusSubscriber(modid = UndergroundBiomesConstructsReworked.MODID)
 public class DataGenerators {
     @SubscribeEvent
+    public static void gatherRegistries(GatherDataRegistryEntriesEvent event) {
+        UBCDatapackProvider.gather(event);
+    }
+
+    @SubscribeEvent
     public static void gatherClientData(GatherDataEvent.Client event) {
         PackOutput packOutput = event.getGenerator().getPackOutput();
         CompletableFuture<HolderLookup.Provider> lookupProvider = event.getReloadableLookupProvider();
-
-        event.createWorldRegistryObjects(UBCDatapackProvider.WORLD_BUILDER, Set.of(UndergroundBiomesConstructsReworked.MODID));
-        event.createReloadableRegistryObjects(UBCDatapackProvider.RELOADABLE_BUILDER, Set.of(UndergroundBiomesConstructsReworked.MODID));
 
         BlockTagsProvider blockTagsProvider = new UBCBlockTagProvider(packOutput, lookupProvider);
         event.addProvider(blockTagsProvider);
@@ -33,9 +35,6 @@ public class DataGenerators {
     public static void gatherServerData(GatherDataEvent.Server event) {
         PackOutput packOutput = event.getGenerator().getPackOutput();
         CompletableFuture<HolderLookup.Provider> lookupProvider = event.getReloadableLookupProvider();
-
-        event.createWorldRegistryObjects(UBCDatapackProvider.WORLD_BUILDER, Set.of(UndergroundBiomesConstructsReworked.MODID));
-        event.createReloadableRegistryObjects(UBCDatapackProvider.RELOADABLE_BUILDER, Set.of(UndergroundBiomesConstructsReworked.MODID));
 
         BlockTagsProvider blockTagsProvider = new UBCBlockTagProvider(packOutput, lookupProvider);
         event.addProvider(blockTagsProvider);

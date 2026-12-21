@@ -1,0 +1,51 @@
+{
+  "type": "undergroundbiomesconstructsreworked:strata",
+  "coverage": 0.5,
+  "coverage_scale": 200.0,
+  "dip_x": 0.04,
+  "dip_z": -0.03,
+  "max_y": 512,
+  "min_y": -16,
+  "palette": [
+    {
+      "state": "minecraft:air",
+      "weight": 24
+    },
+    {
+      "state": "undergroundbiomesconstructsreworked:limestone_block",
+      "weight": 4
+    },
+    {
+      "state": "undergroundbiomesconstructsreworked:shale_block",
+      "weight": 3
+    },
+    {
+      "state": "undergroundbiomesconstructsreworked:siltstone_block",
+      "weight": 3
+    },
+    {
+      "state": "undergroundbiomesconstructsreworked:chalk_block",
+      "weight": 2
+    },
+    {
+      "state": "undergroundbiomesconstructsreworked:dolomite_block",
+      "weight": 2
+    },
+    {
+      "state": "undergroundbiomesconstructsreworked:greywacke_block",
+      "weight": 2
+    },
+    {
+      "state": "undergroundbiomesconstructsreworked:chert_block",
+      "weight": 1
+    }
+  ],
+  "province_scale": 400.0,
+  "target": {
+    "predicate_type": "minecraft:tag_match",
+    "tag": "minecraft:stone_ore_replaceables"
+  },
+  "thickness": 6.0,
+  "warp_amplitude": 8.0,
+  "warp_scale": 48.0
+}

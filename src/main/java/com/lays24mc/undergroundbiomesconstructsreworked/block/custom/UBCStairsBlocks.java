@@ -7,25 +7,15 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.StairBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.material.MapColor;
-import org.apache.logging.log4j.LogManager;
-import org.apache.logging.log4j.Logger;
 
 import java.util.function.Supplier;
 
 public class UBCStairsBlocks extends StairBlock {
 
-    private static final Logger log = LogManager.getLogger(UBCStairsBlocks.class);
-
-    public UBCStairsBlocks(String name, Supplier<Block> baseBlock, MapColor color) {
+    public UBCStairsBlocks(String name, Supplier<Block> baseBlock) {
         super(
                 baseBlock.get().defaultBlockState(),
-                BlockBehaviour.Properties
-                        .of()
-                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(UndergroundBiomesConstructsReworked.MODID, name)))
-                        .strength(2f)
-                        .explosionResistance(6f)
-                        .requiresCorrectToolForDrops()
-                        .mapColor(color));
+                BlockBehaviour.Properties.ofFullCopy(baseBlock.get())
+                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(UndergroundBiomesConstructsReworked.MODID, name))));
     }
 }
