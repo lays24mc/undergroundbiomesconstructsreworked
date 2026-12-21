@@ -368,5 +368,20 @@
   "block.undergroundbiomesconstructsreworked.gneiss_gold_ore": "Gneiss Gold Ore",
   "block.undergroundbiomesconstructsreworked.gneiss_emerald_ore": "Gneiss Emerald Ore",
   "block.undergroundbiomesconstructsreworked.gneiss_redstone_ore": "Gneiss Redstone Ore",
-  "block.undergroundbiomesconstructsreworked.gneiss_lapis_ore": "Gneiss Lapis Lazuli Ore"
+  "block.undergroundbiomesconstructsreworked.gneiss_lapis_ore": "Gneiss Lapis Lazuli Ore",
+  "block.undergroundbiomesconstructsreworked.dacite_brick_block": "Dacite Brick",
+  "block.undergroundbiomesconstructsreworked.dacite_cobble_slab": "Dacite Cobble Slab",
+  "block.undergroundbiomesconstructsreworked.dacite_brick_slab": "Dacite Brick Slab",
+  "block.undergroundbiomesconstructsreworked.dacite_cobble_stairs": "Dacite Cobble Stairs",
+  "block.undergroundbiomesconstructsreworked.dacite_brick_stairs": "Dacite Brick Stairs",
+  "block.undergroundbiomesconstructsreworked.dacite_cobble_wall": "Dacite Cobble Wall",
+  "block.undergroundbiomesconstructsreworked.dacite_brick_wall": "Dacite Brick Wall",
+  "block.undergroundbiomesconstructsreworked.komatiite_cobble_block": "Komatiite Cobblestone",
+  "block.undergroundbiomesconstructsreworked.komatiite_brick_block": "Komatiite Brick",
+  "block.undergroundbiomesconstructsreworked.komatiite_cobble_slab": "Komatiite Cobble Slab",
+  "block.undergroundbiomesconstructsreworked.komatiite_brick_slab": "Komatiite Brick Slab",
+  "block.undergroundbiomesconstructsreworked.komatiite_cobble_stairs": "Komatiite Cobble Stairs",
+  "block.undergroundbiomesconstructsreworked.komatiite_brick_stairs": "Komatiite Brick Stairs",
+  "block.undergroundbiomesconstructsreworked.komatiite_cobble_wall": "Komatiite Cobble Wall",
+  "block.undergroundbiomesconstructsreworked.komatiite_brick_wall": "Komatiite Brick Wall"
 }

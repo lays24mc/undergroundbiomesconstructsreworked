@@ -4,24 +4,16 @@ import com.lays24mc.undergroundbiomesconstructsreworked.UndergroundBiomesConstru
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.WallBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
-import net.minecraft.world.level.material.MapColor;
-import org.apache.logging.log4j.LogManager;
-import org.apache.logging.log4j.Logger;
+
+import java.util.function.Supplier;
 
 public class UBCWallBlocks extends WallBlock {
 
-    private static final Logger log = LogManager.getLogger(UBCWallBlocks.class);
-
-    public UBCWallBlocks(String name, MapColor color) {
-        super(
-                BlockBehaviour.Properties
-                        .of()
-                        .strength(2f)
-                        .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(UndergroundBiomesConstructsReworked.MODID, name)))
-                        .explosionResistance(6f)
-                        .requiresCorrectToolForDrops()
-                        .mapColor(color));
+    public UBCWallBlocks(String name, Supplier<Block> baseBlock) {
+        super(BlockBehaviour.Properties.ofFullCopy(baseBlock.get())
+                .setId(ResourceKey.create(Registries.BLOCK, Identifier.fromNamespaceAndPath(UndergroundBiomesConstructsReworked.MODID, name))));
     }
 }
