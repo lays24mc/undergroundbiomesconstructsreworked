@@ -1,0 +1,8 @@
+{
+  "feature": "undergroundbiomesconstructsreworked:sedimentary_strata",
+  "placement": [
+    {
+      "type": "minecraft:biome"
+    }
+  ]
+}

@@ -48,7 +48,7 @@ authors="Lays24MC"
 description='''
 This is a port of zeno410 UndergroundBiomesConstructs mod. You can found them here: https://www.curseforge.com/minecraft/mc-mods/undergroundbiomesconstructs
 
-The code has been rewritten from scratch, but the existing textures have been retained. In addition, a few new blocks have been added on my part.
+The code has been rewritten from scratch, but the existing textures have been retained. In addition, a few blocks have been added or changed on my part.
 '''
 
 # The [[mixins]] block allows you to declare your mixin config to FML so that it gets loaded.

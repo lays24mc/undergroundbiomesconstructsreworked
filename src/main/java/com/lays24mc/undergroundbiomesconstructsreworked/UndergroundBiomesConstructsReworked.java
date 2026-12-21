@@ -3,6 +3,7 @@ package com.lays24mc.undergroundbiomesconstructsreworked;
 import com.lays24mc.undergroundbiomesconstructsreworked.block.*;
 import com.lays24mc.undergroundbiomesconstructsreworked.compat.terrainslabs.TerrainSlabsCompat;
 import com.lays24mc.undergroundbiomesconstructsreworked.item.UBCItems;
+import com.lays24mc.undergroundbiomesconstructsreworked.worldgen.UBCFeatures;
 import com.mojang.logging.LogUtils;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.network.chat.Component;
@@ -40,6 +41,7 @@ public class UndergroundBiomesConstructsReworked {
         modEventBus.addListener(this::commonSetup);
 
         UBCItems.register(modEventBus);
+        UBCFeatures.register(modEventBus);
 
         SoapstoneBlocks.register(modEventBus);
         RhyoliteBlocks.register(modEventBus);
